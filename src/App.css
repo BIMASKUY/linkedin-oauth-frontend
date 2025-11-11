@@ -1,0 +1,164 @@
+.App {
+  width: 100%;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.login-section {
+  text-align: center;
+}
+
+.login-section p {
+  color: #666;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.linkedin-btn {
+  background: #0077b5;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.linkedin-btn:hover {
+  background: #005885;
+  transform: translateY(-2px);
+}
+
+.linkedin-btn:active {
+  transform: translateY(0);
+}
+
+.success-section,
+.error-section {
+  text-align: center;
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  background: #10b981;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  margin: 0 auto 20px;
+}
+
+.error-icon {
+  width: 60px;
+  height: 60px;
+  background: #ef4444;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  margin: 0 auto 20px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.success-section p,
+.error-section p {
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.code-box {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 20px 0;
+  word-break: break-all;
+}
+
+.code-box code {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.copy-btn {
+  background: #0077b5;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.copy-btn:hover {
+  background: #005885;
+}
+
+.reset-btn {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: #4b5563;
+}
+
+.error-message {
+  color: #ef4444;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.note {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
